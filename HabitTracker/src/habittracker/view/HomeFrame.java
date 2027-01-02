@@ -2,7 +2,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
  */
-package habittracker;
+package habittracker.view;
 
 /**
  *
@@ -73,7 +73,6 @@ public class HomeFrame extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setTitle("Habbit Tracker");
-        setPreferredSize(new java.awt.Dimension(420, 720));
 
         jPanel1.setBackground(new java.awt.Color(250, 250, 252));
 
